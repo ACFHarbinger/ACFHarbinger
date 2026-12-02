@@ -52,43 +52,43 @@
   <g transform="translate(0, 55)">
     <g transform="translate(0, 0)">
       <text x="25" y="15" class="lang-name">Lean</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">89.19%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">85.86%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
-        <rect rx="4" ry="4" x="0" y="0" width="182" height="8" fill="#858585"/>
+        <rect rx="4" ry="4" x="0" y="0" width="176" height="8" fill="#858585"/>
       </svg>
     </g>
 
     <g transform="translate(0, 40)">
+      <text x="25" y="15" class="lang-name">TypeScript</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">5.25%</text>
+      <svg width="245" x="25" y="22">
+        <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
+        <rect rx="4" ry="4" x="0" y="0" width="10" height="8" fill="#3178c6"/>
+      </svg>
+    </g>
+
+    <g transform="translate(0, 80)">
       <text x="25" y="15" class="lang-name">Python</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">4.34%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">4.22%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="8" height="8" fill="#3572A5"/>
       </svg>
     </g>
 
-    <g transform="translate(0, 80)">
+    <g transform="translate(0, 120)">
       <text x="25" y="15" class="lang-name">C++</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">3.19%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">3.12%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="6" height="8" fill="#f34b7d"/>
       </svg>
     </g>
 
-    <g transform="translate(0, 120)">
-      <text x="25" y="15" class="lang-name">TypeScript</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">1.83%</text>
-      <svg width="245" x="25" y="22">
-        <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
-        <rect rx="4" ry="4" x="0" y="0" width="3" height="8" fill="#3178c6"/>
-      </svg>
-    </g>
-
     <g transform="translate(0, 160)">
       <text x="25" y="15" class="lang-name">Rust</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">0.52%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">0.50%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#dea584"/>
@@ -96,20 +96,20 @@
     </g>
 
     <g transform="translate(0, 200)">
-      <text x="25" y="15" class="lang-name">Jupyter Notebook</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">0.13%</text>
+      <text x="25" y="15" class="lang-name">JavaScript</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">0.14%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
-        <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#DA5B0B"/>
+        <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#f1e05a"/>
       </svg>
     </g>
 
     <g transform="translate(0, 240)">
-      <text x="25" y="15" class="lang-name">JavaScript</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">0.11%</text>
+      <text x="25" y="15" class="lang-name">Jupyter Notebook</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">0.12%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
-        <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#f1e05a"/>
+        <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#DA5B0B"/>
       </svg>
     </g>
 
@@ -124,7 +124,7 @@
 
     <g transform="translate(0, 320)">
       <text x="25" y="15" class="lang-name">C</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">0.11%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">0.10%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#555555"/>
@@ -132,6 +132,15 @@
     </g>
 
     <g transform="translate(0, 360)">
+      <text x="25" y="15" class="lang-name">CSS</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">0.09%</text>
+      <svg width="245" x="25" y="22">
+        <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
+        <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#663399"/>
+      </svg>
+    </g>
+
+    <g transform="translate(0, 400)">
       <text x="25" y="15" class="lang-name">CMake</text>
       <text x="270" y="15" text-anchor="end" class="lang-pct">0.07%</text>
       <svg width="245" x="25" y="22">
@@ -140,21 +149,12 @@
       </svg>
     </g>
 
-    <g transform="translate(0, 400)">
+    <g transform="translate(0, 440)">
       <text x="25" y="15" class="lang-name">Shell</text>
       <text x="270" y="15" text-anchor="end" class="lang-pct">0.06%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#89e051"/>
-      </svg>
-    </g>
-
-    <g transform="translate(0, 440)">
-      <text x="25" y="15" class="lang-name">KiCad Layout</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">0.06%</text>
-      <svg width="245" x="25" y="22">
-        <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
-        <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#2f4aab"/>
       </svg>
     </g>
 
