@@ -52,7 +52,7 @@
   <g transform="translate(0, 55)">
     <g transform="translate(0, 0)">
       <text x="25" y="15" class="lang-name">Lean</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">85.63%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">85.61%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="175" height="8" fill="#3d6ac9"/>
@@ -61,7 +61,7 @@
 
     <g transform="translate(0, 40)">
       <text x="25" y="15" class="lang-name">TypeScript</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">5.38%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">5.39%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="11" height="8" fill="#3178c6"/>
@@ -70,7 +70,7 @@
 
     <g transform="translate(0, 80)">
       <text x="25" y="15" class="lang-name">Python</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">4.27%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">4.28%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="8" height="8" fill="#3572A5"/>
@@ -97,7 +97,7 @@
 
     <g transform="translate(0, 200)">
       <text x="25" y="15" class="lang-name">JavaScript</text>
-      <text x="270" y="15" text-anchor="end" class="lang-pct">0.14%</text>
+      <text x="270" y="15" text-anchor="end" class="lang-pct">0.15%</text>
       <svg width="245" x="25" y="22">
         <rect rx="4" ry="4" x="0" y="0" width="245" height="8" fill="rgba(255,255,255,0.1)"/>
         <rect rx="4" ry="4" x="0" y="0" width="2" height="8" fill="#f1e05a"/>
